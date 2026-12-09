@@ -18,10 +18,6 @@
   <a href="https://blog.naver.com/beeny_45"><img src="https://img.shields.io/badge/Blog-beeny__45-333333?style=flat-square&logo=naver&logoColor=white"/></a>
 </p>
 
-<p align="center">
-  <sub>🛠 <b>NOW</b> · Safe42로 2026 42경산 아이디어 경진대회 준비 중 (12/9 발표)</sub>
-</p>
-
 ---
 
 ### 🏆 Achievements
