@@ -26,13 +26,13 @@
   🥇 <b>대상</b> · 대구가톨릭대학교 총장상<br/>
   <sub>2026 빌드 투게더 AI 해커톤 — <a href="https://github.com/SeungbeenYoo/AnBu">안부</a></sub>
   <br/><br/>
-  ✅ <b>2라운드 진출</b><br/>
+  ✅ <b>2라운드 진출</b> · 사업화자금 약 2천만 원<br/>
   <sub>모두의 창업 — <a href="https://github.com/SeungbeenYoo/Cano-APP">Cano</a></sub>
 </p>
 
 ### 💡 Projects
-- <img src="https://raw.githubusercontent.com/SeungbeenYoo/Cano-APP/main/assets/logo/Cano_symbol_01_overlap_card.png" width="18" height="18" alt="Cano"/> [**Cano**](https://github.com/SeungbeenYoo/Cano-APP) — 카드·멤버십 혜택, 노치지 말자 · 모두의 창업 2라운드 진출
+- <img src="https://raw.githubusercontent.com/SeungbeenYoo/Cano-APP/main/assets/logo/Cano_symbol_01_overlap_card.png" width="18" height="18" alt="Cano"/> [**Cano**](https://github.com/SeungbeenYoo/Cano-APP) — 카드·멤버십 혜택, 노치지 말자 · 모두의 창업 2라운드 진출 · 사업화자금 약 2천만 원 · [▶ 앱 미리보기](https://seungbeenyoo.github.io/Cano-APP/)
 - [**🏠 안부**](https://github.com/SeungbeenYoo/AnBu) — 도장 찍기 전, 계약서의 안부를 묻다
-- ~~[**📱 Recatch-APP**](https://github.com/SeungbeenYoo/Recatch-APP) — 모두의 창업 앱 데모버전~~ · Cano 이전 버전
 - [**🍒 대추챗**](https://github.com/SeungbeenYoo/DaechuChat) — 커피 대신 대추차 한 잔 · 경산 청년 창업가 로테이션 네트워킹 정책 제안
 - [**🚜 Safe42**](https://github.com/SeungbeenYoo/Safe42_42IdeaContest) — 다치기 전에 멈춘다 · 농기계 끼임 선제 차단 온디바이스 AI
+- <del><a href="https://github.com/SeungbeenYoo/Recatch-APP"><b>📱 Recatch-APP</b></a> — 모두의 창업 앱 데모버전</del> · Cano 이전 버전
