@@ -26,7 +26,7 @@
   🥇 <b>대상</b> · 대구가톨릭대학교 총장상<br/>
   <sub>2026 빌드 투게더 AI 해커톤 — <a href="https://github.com/SeungbeenYoo/AnBu">안부</a></sub>
   <br/><br/>
-  ✅ <b>2라운드 진출</b> · 사업화자금 약 2천만 원<br/>
+  ✅ <b>1·2라운드 진출</b> · 사업화자금 약 2천만 원<br/>
   <sub>모두의 창업 — <a href="https://github.com/SeungbeenYoo/Cano-APP">Cano</a></sub>
 </p>
 
