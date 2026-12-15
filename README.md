@@ -23,7 +23,7 @@
 ### 🏆 Achievements
 
 <p align="center">
-  <img src="./money-billboard.svg" width="560" alt="누적 지원금 · 상금 23,000,000원"/>
+  <img src="./money-billboard.svg?v=2" width="560" alt="누적 지원금 · 상금 23,000,000원"/>
 </p>
 
 <p align="center">
